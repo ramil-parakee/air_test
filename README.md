@@ -1,6 +1,8 @@
 # Pomodoro Timer
 
-Минималистичный веб-сервис Pomodoro Timer, готовый к деплою на Cloudflare Workers / Pages.
+Минималистичный веб-сервис Pomodoro Timer, размещённый на Cloudflare Workers.
+
+**Live Demo:** https://pomodoro-timer.ram-9058007995.workers.dev
 
 ## Возможности
 - Режимы **Фокус** (25 мин), **Короткий перерыв** (5 мин) и **Длинный перерыв** (15 мин) с настройкой длительности
